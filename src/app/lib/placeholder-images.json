@@ -1,0 +1,25 @@
+
+{
+  "clips": [
+    {
+      "id": "1",
+      "url": "https://picsum.photos/seed/clip1/600/400",
+      "hint": "nature landscape"
+    },
+    {
+      "id": "2",
+      "url": "https://picsum.photos/seed/clip2/600/400",
+      "hint": "urban city"
+    },
+    {
+      "id": "3",
+      "url": "https://picsum.photos/seed/clip3/600/400",
+      "hint": "ocean waves"
+    },
+    {
+      "id": "4",
+      "url": "https://picsum.photos/seed/clip4/600/400",
+      "hint": "mountain peak"
+    }
+  ]
+}
